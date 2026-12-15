@@ -1,11 +1,26 @@
 # INFD-Capstone-MRSA
 
+## Data Analysis Research Questions
+
 Analysis of 2024 global antibiotic resistance prevalence to identify: 
 
-1) Which antibiotics are most accessible and currently in use? How can this inform current global antibiotic resistance profiles?
-2) Which MRSA bacteria resistance mechanisms should be targeted for most efficient re-sensitisation to (1). 
+1) Which antibiotics are currently most accessible and in use? How can this inform current global antibiotic resistance profiles?
+2) Which MRSA bacteria resistance mechanisms should be targeted for most efficient re-sensitisation to current first-line antibiotics?
 
-## Sources
+This data informed the direct and methods for our USYD Infectious Disease Capstone. 
+
+## Full Capstone Project
+
+Pilot Study: “Resensitising MRSA to Beta-Lactam Antibiotics using a PrsA Pro-Drug Inhibitor Delivered by Alkylated Nanolipid Particles”
+
+• Methicillin-resistant Staphylococcus aureus (MRSA) infections are a global threat in hospital and community settings. Our team of medicinal chemists and medical scientists identified and targeted PrsA foldase, responsible for beta-lactam resistant PBP2a expression, to resensitize MRSA strains to existing first-line antibiotics. 
+
+## Final Research Report
+
+[MCHM.INFD3888 Group 4.pdf](https://github.com/user-attachments/files/36404912/MCHM.INFD3888.Group.4.pdf)
+
+
+## Data Sources
 
 * [WHO GLASS Github](https://github.com/WorldHealthOrganization/GLASS-Dashboard?utm_source=chatgpt.com)
 
